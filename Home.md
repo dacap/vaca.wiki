@@ -4,6 +4,8 @@ Vaca means _Visual Application Components Abstraction_, a library to program app
 
 ## Examples
 
+Here a simple _Hello World_ in Vaca:
+
     #include <Vaca/Vaca.h>
 
     using namespace Vaca;
@@ -28,7 +30,7 @@ Vaca means _Visual Application Components Abstraction_, a library to program app
       return 0;
     }
 
-# Another Example
+This is a variation, there is no need to extend the `Frame` class:
 
     #include <Vaca/Vaca.h>
 

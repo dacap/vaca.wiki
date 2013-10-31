@@ -1,6 +1,6 @@
 ## What is Vaca?
 
-Vaca means _Visual Application Components Abstraction_, it's an experimental library to program applications for Windows using C++ language and classes, with a simple OOP approach (STL, Signal/Slot). It's a wrapper for the Win32 API, but with additional functionality like dockable tool bars and layout managers.
+Vaca means _Visual Application Components Abstraction_, it's an experimental library to program applications for Windows using C++ language and classes, with a simple OOP approach (RAII idiom, STL, signals/slots). It's a wrapper for the Win32 API, but with additional functionality like dockable tool bars and layout managers.
 
 ## What does it mean that Vaca is _experimental_?
 

@@ -6,6 +6,10 @@ Vaca means _Visual Application Components Abstraction_, it's an experimental lib
 
 The current API is unstable, it can change in the future. Also you are encourage to help us with new ideas to improve the library design. Basically you should use this library to develop test programs or small utilities.
 
+## Examples
+
+[Here some examples](Examples) of what you can do with Vaca.
+
 ## Features
 
 * **Native Windows** controls.
@@ -17,7 +21,7 @@ The current API is unstable, it can change in the future. Also you are encourage
 * **Multiple Document Interface** support.
 * **Scintilla** wrapper.
 
-## API Examples
+## API Example
 
 Here a simple _Hello World_ in Vaca:
 

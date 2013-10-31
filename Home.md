@@ -8,14 +8,14 @@ The current API is unstable, it can change in the future. Also you are encourage
 
 ## Features
 
-* Native Windows controls.
-* Layout managers: Automatic repositioning of widgets.
-* Signals/slots pattern.
-* Unicode support.
-* Multi-threading support.
-* Dockable bars implementation from scratch.
-* Multiple Document Interface support.
-* Scintilla wrapper.
+* **Native Windows** controls.
+* **Layout managers**: Automatic repositioning of widgets.
+* Usage of **signals/slots** to hook events (without special preprocessors).
+* **Unicode** support.
+* **Multi-threading** support.
+* **Dockable bars** implementation from scratch.
+* **Multiple Document Interface** support.
+* **Scintilla** wrapper.
 
 ## API Examples
 

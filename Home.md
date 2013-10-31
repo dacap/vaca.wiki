@@ -8,7 +8,7 @@ The current API is unstable, it can change in the future. Also you are encourage
 
 ## Examples
 
-[Here some examples](Examples) of what you can do with Vaca.
+[Here some examples](wiki/Examples) of what you can do with Vaca.
 
 ## Features
 

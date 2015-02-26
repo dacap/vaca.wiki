@@ -25,9 +25,9 @@ The current API is unstable, it can change in the future. Also you are encourage
 
 Here a simple _Hello World_ in Vaca:
 
-    #include <Vaca/Vaca.h>
+    #include <vaca/vaca.h>
 
-    using namespace Vaca;
+    using namespace vaca;
 
     class MainFrame : public Frame
     {
@@ -51,7 +51,7 @@ Here a simple _Hello World_ in Vaca:
 
 This is a variation, there is no need to extend the `Frame` class:
 
-    #include <Vaca/Vaca.h>
+    #include <vaca/vaca.h>
 
     using namespace Vaca;
 

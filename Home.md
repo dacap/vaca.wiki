@@ -18,6 +18,7 @@ The current API is unstable, it can change in the future. Also you are encourage
 * **Unicode** support.
 * **Multi-threading** support.
 * **Dockable bars** implementation from scratch.
+  * Note: Last working version of dockable bars is [v0.0.7](https://github.com/dacap/vaca/tree/v0.0.7), this feature is temporarily broken in `master` branch.
 * **Multiple Document Interface** support.
 * **Scintilla** wrapper.
 

@@ -53,7 +53,7 @@ This is a variation, there is no need to extend the `Frame` class:
 
     #include <vaca/vaca.h>
 
-    using namespace Vaca;
+    using namespace vaca;
 
     int VACA_MAIN()
     {
